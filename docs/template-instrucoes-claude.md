@@ -7,11 +7,11 @@
 Vale para o Projeto moderno do Claude (conversa coordenadora + threads, desde 12/2026).
 
 1. Crie o Projeto da disciplina no Claude (ou migre o antigo com **Começar**).
-2. **Configurações → Geral:** nome `26.2 · Nome da disciplina`, ícone, e em **No que você quer trabalhar** o objetivo em uma frase: _Estudar {Nome} ({ENC-NN}) em {AAAA/P}: entender a teoria, praticar as listas no método de dicas e revisar para as provas._ Modelos: coordenador Opus, threads Opus com esforço Médio (troque as threads para Sonnet se o limite do plano apertar).
+2. **Configurações → Geral:** nome `AA.P · Nome da disciplina` (ex.: `26.2 · Compiladores`, `27.1 · Redes de Computadores`), ícone, e em **No que você quer trabalhar** o objetivo em uma frase: _Estudar {Nome} ({ENC-NN}) em {AAAA/P}: entender a teoria, praticar as listas no método de dicas e revisar para as provas._ Modelos: coordenador Opus, threads Opus com esforço Médio (troque as threads para Sonnet se o limite do plano apertar).
 3. **Configurações → Memória → Instruções do projeto:** cole o **bloco base** e, logo abaixo, os **módulos** da disciplina (tabela no fim desta página). Preencha o que estiver em _itálico_.
 4. **Aba Contexto → Adicionar contexto:** o `README.md` da pasta da disciplina e os materiais da unidade atual.
 5. **Primeira mensagem:** cole o modelo do estado inicial (seção 3) preenchido e peça "salve isso na memória do projeto".
-6. As disciplinas do 5º semestre já têm o arquivo pronto: `05-semestre/<disciplina>/instrucoes-claude.md`.
+6. As disciplinas do 5º e do 6º semestre já têm o arquivo pronto: `NN-semestre/<disciplina>/instrucoes-claude.md`. Teoria e laboratório da mesma matéria (ex.: Circuitos Elétricos II + Lab II) ficam num Projeto só: o arquivo da teoria cobre os dois.
 7. Fim do semestre: **Configurações → Geral → Arquivar** (some da barra lateral, nada é apagado).
 
 > [!TIP]
