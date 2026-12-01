@@ -109,7 +109,7 @@ Diagramas de fluxo, estados e árvores podem ser feitos em Mermaid (bloco `merma
 | `fix` | Correção | `fix(fisica-i): unidade errada no exercício 4 da lista 3` |
 | `chore` | Estrutura do repositório (escopo `repo`) | `chore(repo): pastas do 6º semestre` |
 
-**Fluxo:** anotações e exercícios vão em commits atômicos direto na `main`, porque é um caderno e PR por aula seria atrito. Mudanças de estrutura (templates, README da raiz, CI) vão por branch + PR + squash, como nos outros repositórios.
+**Fluxo:** anotações e exercícios vão em commits atômicos direto na `main`, porque é um caderno e PR por aula seria atrito. Desde 01/12/2026, organização e estrutura (templates, READMEs, instruções, pastas) também vão direto na `main`: aqui é para aprender e organizar. Branch + PR + squash só nos projetos de portfólio, que têm repositório próprio.
 
 ## ☁️ Google Drive
 
